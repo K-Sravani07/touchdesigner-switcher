@@ -1,0 +1,14 @@
+# TouchDesigner housekeeping
+Backup/
+old_versions/
+
+# Plugin, 3D models and large files (see README)
+MediaPipe/
+*.glb
+*.gltf
+*.bin
+*.zip
+*.ply
+*.blend
+*.blend1
+*.mp4
